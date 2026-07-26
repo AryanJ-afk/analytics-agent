@@ -4,7 +4,7 @@ Upload CSVs, ask questions in plain English, get SQL, a table, and a chart back.
 
 A single-user natural-language analytics tool. CSVs are ingested into PostgreSQL, the live schema is fed to an LLM which generates a `SELECT` query, and the query is executed under a read-only database role before results are returned to a React frontend.
 
-![screenshot](docs/screenshot.png)
+![screenshot](screenshot.jpg)
 
 ---
 
