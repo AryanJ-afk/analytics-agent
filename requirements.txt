@@ -1,0 +1,9 @@
+sqlalchemy
+python-dotenv
+fastapi
+pandas
+langchain_openai
+pydantic
+openai
+uvicorn
+python-multipart
